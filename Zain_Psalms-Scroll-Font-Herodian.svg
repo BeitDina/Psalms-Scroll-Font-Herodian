@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   inkscape:version="1.0rc1 (09960d6f05, 2020-04-09)"
+   sodipodi:docname="Zain_Psalms-Scroll-Font-Herodian.svg"
+   id="svg4"
+   viewBox="-10 0 810 1024"
+   version="1.1">
+  <metadata
+     id="metadata10">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <defs
+     id="defs8" />
+  <sodipodi:namedview
+     inkscape:current-layer="svg4"
+     inkscape:window-maximized="1"
+     inkscape:window-y="-9"
+     inkscape:window-x="-9"
+     inkscape:cy="762.54536"
+     inkscape:cx="401.98668"
+     inkscape:zoom="0.19334951"
+     showgrid="false"
+     id="namedview6"
+     inkscape:window-height="707"
+     inkscape:window-width="1024"
+     inkscape:pageshadow="2"
+     inkscape:pageopacity="0"
+     guidetolerance="10"
+     gridtolerance="10"
+     objecttolerance="10"
+     borderopacity="1"
+     bordercolor="#666666"
+     pagecolor="#ffffff" />
+  <path
+     sodipodi:nodetypes="scsccssssssccssscs"
+     inkscape:connector-curvature="0"
+     id="path114"
+     d="m 651.2631,975.83506 c -1.98691,-3.47442 -11.8747,-19.69287 -21.9729,-36.0409 C 596.19061,885.08546 560.50952,826.73098 525.33885,769.30841 468.17852,675.9837 412.36638,585.12047 371.17543,516.36984 316.52367,416.88871 243.71301,321.7397 184.48273,228.22224 169.00269,203.66467 149.07465,180.17246 110.57991,141.10172 100.50942,130.88055 90.910349,119.41573 89.248629,115.62434 c -2.86423,-6.53503 -2.46615,-7.56283 7.65677,-19.769187 C 113.53684,75.800746 142.91216,45.58508 145.7774,45.58508 c 7.70617,0 34.49963,13.522367 47.30904,23.876352 27.24369,22.021391 32.81039,39.080338 20.76598,63.637278 -7.61143,15.51872 -7.09277,20.15643 3.61191,32.29658 100.3876,152.92117 153.66995,235.09634 204.9802,312.62141 77.5134,117.0565 117.3527,179.54191 162.6131,255.04836 24.1365,40.26621 123.0183,209.53379 123.0183,210.58498 0,0.30623 -13.7156,10.25819 -30.4791,22.11549 l -22.72113,16.38673 z"
+     style="fill:#000000;stroke-width:2.20991" />
+</svg>
