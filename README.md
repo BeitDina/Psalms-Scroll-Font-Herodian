@@ -9,6 +9,8 @@ that contains the Yod Hey Wav Hey in Paleo-Hebrew Alphabet drawing in this font 
 that is Sil Open Source Font License and this version is released under GNU General Public License v2
 http://www.gnu.org/licenses/gpl.html | http://opensource.org/licenses/gpl-license.php
 The fonts are encoded according to Unicode font subset maps chart at http://www.unicode.org/charts/index.html
+
+![Sample](https://github.com/BeitDina/Psalms-Scroll-Font-Herodian/blob/bce95b9235bd77306060003a102e1938f7907194/ScreenShouts/TOPN_015_02122026_142555.jpg)
    
 1. [To Install the Font on Computer]     
 2. [Install Font on Browser]   [Install Font on Computer]( #install-font-on-computer ) 
